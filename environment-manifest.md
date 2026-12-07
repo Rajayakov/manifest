@@ -2,7 +2,7 @@
 
 _Автосгенерировано хуком `scripts/sync-environment-manifest.sh` (SessionStart). Не редактировать вручную — правки будут перезаписаны следующей сессией._
 
-Дата последнего обновления: 2026-12-06 11:45:52 +0700
+Дата последнего обновления: 2026-12-07 16:15:21 +0700
 
 ## Скиллы — ~/.claude/skills
 
@@ -23,6 +23,7 @@ _Автосгенерировано хуком `scripts/sync-environment-manifes
 | caveman-review | symlink | ../../.agents/skills/caveman-review |
 | caveman-stats | symlink | ../../.agents/skills/caveman-stats |
 | changelog-generator | symlink | ../../.agents/skills/changelog-generator |
+| cli-anything | symlink | ../../.agents/skills/cli-anything |
 | competitive-ads-extractor | symlink | ../../.agents/skills/competitive-ads-extractor |
 | composio-cli | symlink | ../../.agents/skills/composio-cli |
 | connect | symlink | ../../.agents/skills/connect |
@@ -150,6 +151,16 @@ _Автосгенерировано хуком `scripts/sync-environment-manifes
         "lastUpdated": "2026-12-06T04:10:12.774Z",
         "gitCommitSha": "669039194fe272fe458c3c112cb6441b6dcc25a2"
       }
+    ],
+    "cli-anything@cli-anything": [
+      {
+        "scope": "user",
+        "installPath": "/Users/Rajuna/.claude/plugins/cache/cli-anything/cli-anything/34f519533bc1",
+        "version": "34f519533bc1",
+        "installedAt": "2026-12-07T09:15:14.320Z",
+        "lastUpdated": "2026-12-07T09:15:14.320Z",
+        "gitCommitSha": "34f519533bc175d2fe287ab8316b0dd99bb9cc43"
+      }
     ]
   }
 }```
@@ -160,6 +171,7 @@ _Автосгенерировано хуком `scripts/sync-environment-manifes
 |---|---|
 | aaron-marketing@aaron | включен |
 | claude-code-setup@claude-plugins-official | включен |
+| cli-anything@cli-anything | включен |
 | gearbox@gearbox | включен |
 | github@claude-plugins-official | отключен (disabled) |
 | web-quality-skills@addy-web-quality-skills | включен |
@@ -170,9 +182,9 @@ _Автосгенерировано хуком `scripts/sync-environment-manifes
 
 | Плагин | usageCount | lastUsedAt |
 |---|---|---|
-| aaron-marketing@aaron | 2166 | 2026-12-06 |
-| gearbox@gearbox | 423 | 2026-12-06 |
-| superpowers@skills-dir | 379 | 2026-12-06 |
+| aaron-marketing@aaron | 2183 | 2026-12-07 |
+| gearbox@gearbox | 435 | 2026-12-07 |
+| superpowers@skills-dir | 385 | 2026-12-07 |
 | taste-skill@skills-dir | 19 | 2026-07-15 |
 | ui-ux-pro-max@skills-dir | 6 | 2026-07-15 |
 | claude-code-setup@claude-plugins-official | 1 | 2026-07-22 |
@@ -195,6 +207,7 @@ _Автосгенерировано хуком `scripts/sync-environment-manifes
 | cowork-plugin-management@synced | 0 | 2026-10-30 |
 | cc-plugin-privacy@builtin | 0 | 2026-11-12 |
 | cc-plugin-easel@builtin | 0 | 2026-11-13 |
+| cc-plugin-verbs@builtin | 0 | 2026-12-06 |
 
 ### skillUsage (top-level и namespaced)
 
@@ -434,7 +447,7 @@ _Автосгенерировано хуком `scripts/sync-environment-manifes
 |---|---|---|---|---|
 | /Users/Rajuna/projects/The-Open-Sky | git@github.com:Rajayakov/The-Open-Sky.git | design-system-sync | 011a37a Sync design-system docs: CLAUDE.md, DESIGN.md, materials | 48 uncommitted |
 | /Users/Rajuna/projects/kambo-landing | https://github.com/Rajayakov/Kambo-Landing.git | main | b0b02e1 Content: replace frog favicon with the requested star icon | clean |
-| /Users/Rajuna/projects/Yakov-Rajuna | git@github.com:Rajayakov/Yakov-Rajuna.git | main | 079cf70 auto: sync environment manifest | 1 uncommitted |
+| /Users/Rajuna/projects/Yakov-Rajuna | git@github.com:Rajayakov/Yakov-Rajuna.git | main | 943197e auto: sync environment manifest | 1 uncommitted |
 
 ## Локальные скиллы внутри проектов
 

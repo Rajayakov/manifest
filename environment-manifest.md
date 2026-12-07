@@ -2,7 +2,7 @@
 
 _Автосгенерировано хуком `scripts/sync-environment-manifest.sh` (SessionStart). Не редактировать вручную — правки будут перезаписаны следующей сессией._
 
-Дата последнего обновления: 2026-12-07 16:17:14 +0700
+Дата последнего обновления: 2026-12-07 16:17:46 +0700
 
 ## Скиллы — ~/.claude/skills
 
@@ -447,7 +447,7 @@ _Автосгенерировано хуком `scripts/sync-environment-manifes
 |---|---|---|---|---|
 | /Users/Rajuna/projects/The-Open-Sky | git@github.com:Rajayakov/The-Open-Sky.git | design-system-sync | 011a37a Sync design-system docs: CLAUDE.md, DESIGN.md, materials | 48 uncommitted |
 | /Users/Rajuna/projects/kambo-landing | https://github.com/Rajayakov/Kambo-Landing.git | main | b0b02e1 Content: replace frog favicon with the requested star icon | clean |
-| /Users/Rajuna/projects/Yakov-Rajuna | git@github.com:Rajayakov/Yakov-Rajuna.git | main | 832ed4a auto: sync environment manifest | 1 uncommitted |
+| /Users/Rajuna/projects/Yakov-Rajuna | git@github.com:Rajayakov/Yakov-Rajuna.git | main | cc3d3eb auto: sync environment manifest | 2 uncommitted |
 
 ## Локальные скиллы внутри проектов
 
@@ -472,3 +472,5 @@ _Автосгенерировано хуком `scripts/sync-environment-manifes
 ## Решения
 
 - frontend-design / imagegen-frontend-web / design-taste-frontend и caveman-скиллы (caveman, caveman-commit, caveman-compress, caveman-help, caveman-review, caveman-stats, cavecrew) — решено оставить в глобальной ~/.claude/skills (через ~/.agents/skills), не удалять. Общие для всех текущих и будущих проектов.
+
+- CLI-Anything (HKUDS/CLI-Anything): плагин cli-anything@cli-anything (маркетплейс — локальная копия ~/.local/share/CLI-Anything, т.к. git clone из GitHub через claude plugin marketplace add падает с Invalid path); скилл cli-anything (из cli-hub-meta-skill, через ai-install; для чата Desktop нужен zip ~/claude-ai-skills/cli-anything.zip вручную); cli-hub 0.4.1 — uv tool install cli-anything-hub, бинарник ~/.local/bin/cli-hub (pip3 сломан: PYTHONPATH на несуществующий Python 3.11, системный 3.9 < 3.10).

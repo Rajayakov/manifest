@@ -2,7 +2,7 @@
 
 _Автосгенерировано хуком `scripts/sync-environment-manifest.sh` (SessionStart). Не редактировать вручную — правки будут перезаписаны следующей сессией._
 
-Дата последнего обновления: 2026-12-07 16:15:21 +0700
+Дата последнего обновления: 2026-12-07 16:16:04 +0700
 
 ## Скиллы — ~/.claude/skills
 
@@ -67,7 +67,7 @@ _Автосгенерировано хуком `scripts/sync-environment-manifes
 | music-analysis | symlink | ../../.agents/skills/music-analysis |
 | obscura | symlink | ../../.agents/skills/obscura |
 | performance-and-web-vitals | symlink | ../../.agents/skills/performance-and-web-vitals |
-| plugin-clone-measure | dir | local dir |
+| plugin-clone-measure | symlink | ../../.agents/skills/plugin-clone-measure |
 | ponytail | symlink | ../../.agents/skills/ponytail |
 | raffle-winner-picker | symlink | ../../.agents/skills/raffle-winner-picker |
 | refactoring-ui | symlink | ../../.agents/skills/refactoring-ui |
@@ -182,7 +182,7 @@ _Автосгенерировано хуком `scripts/sync-environment-manifes
 
 | Плагин | usageCount | lastUsedAt |
 |---|---|---|
-| aaron-marketing@aaron | 2183 | 2026-12-07 |
+| aaron-marketing@aaron | 2185 | 2026-12-07 |
 | gearbox@gearbox | 435 | 2026-12-07 |
 | superpowers@skills-dir | 385 | 2026-12-07 |
 | taste-skill@skills-dir | 19 | 2026-07-15 |
@@ -447,7 +447,7 @@ _Автосгенерировано хуком `scripts/sync-environment-manifes
 |---|---|---|---|---|
 | /Users/Rajuna/projects/The-Open-Sky | git@github.com:Rajayakov/The-Open-Sky.git | design-system-sync | 011a37a Sync design-system docs: CLAUDE.md, DESIGN.md, materials | 48 uncommitted |
 | /Users/Rajuna/projects/kambo-landing | https://github.com/Rajayakov/Kambo-Landing.git | main | b0b02e1 Content: replace frog favicon with the requested star icon | clean |
-| /Users/Rajuna/projects/Yakov-Rajuna | git@github.com:Rajayakov/Yakov-Rajuna.git | main | 943197e auto: sync environment manifest | 1 uncommitted |
+| /Users/Rajuna/projects/Yakov-Rajuna | git@github.com:Rajayakov/Yakov-Rajuna.git | main | d7f4fd5 auto: sync environment manifest | 1 uncommitted |
 
 ## Локальные скиллы внутри проектов
 

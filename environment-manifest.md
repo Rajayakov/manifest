@@ -2,7 +2,7 @@
 
 _Автосгенерировано хуком `scripts/sync-environment-manifest.sh` (SessionStart). Не редактировать вручную — правки будут перезаписаны следующей сессией._
 
-Дата последнего обновления: 2026-12-09 11:07:03 +0700
+Дата последнего обновления: 2026-12-09 11:08:31 +0700
 
 ## Скиллы — ~/.claude/skills
 
@@ -182,9 +182,9 @@ _Автосгенерировано хуком `scripts/sync-environment-manifes
 
 | Плагин | usageCount | lastUsedAt |
 |---|---|---|
-| aaron-marketing@aaron | 2201 | 2026-12-09 |
-| gearbox@gearbox | 446 | 2026-12-09 |
-| superpowers@skills-dir | 388 | 2026-12-09 |
+| aaron-marketing@aaron | 2203 | 2026-12-09 |
+| gearbox@gearbox | 448 | 2026-12-09 |
+| superpowers@skills-dir | 389 | 2026-12-09 |
 | taste-skill@skills-dir | 19 | 2026-07-15 |
 | ui-ux-pro-max@skills-dir | 6 | 2026-07-15 |
 | claude-code-setup@claude-plugins-official | 1 | 2026-07-22 |
@@ -209,6 +209,92 @@ _Автосгенерировано хуком `scripts/sync-environment-manifes
 | cc-plugin-easel@builtin | 0 | 2026-11-13 |
 | cc-plugin-verbs@builtin | 0 | 2026-12-06 |
 | cli-anything@cli-anything | 0 | 2026-12-08 |
+| plugin-clone-measure@synced | 0 | 2026-12-09 |
+| reverse-engineer-anything@synced | 0 | 2026-12-09 |
+| ig-viral@synced | 0 | 2026-12-09 |
+| ig-story@synced | 0 | 2026-12-09 |
+| ig-repurpose@synced | 0 | 2026-12-09 |
+| ig-reply@synced | 0 | 2026-12-09 |
+| ig-reel@synced | 0 | 2026-12-09 |
+| ig-profile@synced | 0 | 2026-12-09 |
+| ig-plan@synced | 0 | 2026-12-09 |
+| ig-human@synced | 0 | 2026-12-09 |
+| ig-dm@synced | 0 | 2026-12-09 |
+| ig-comment@synced | 0 | 2026-12-09 |
+| ig-carousel@synced | 0 | 2026-12-09 |
+| ig-caption@synced | 0 | 2026-12-09 |
+| ig-audit@synced | 0 | 2026-12-09 |
+| landing-page-copywriter@synced | 0 | 2026-12-09 |
+| information-architecture@synced | 0 | 2026-12-09 |
+| improve-website@synced | 0 | 2026-12-09 |
+| impeccable@synced | 0 | 2026-12-09 |
+| find-skills@synced | 0 | 2026-12-09 |
+| design-tokens@synced | 0 | 2026-12-09 |
+| design-system-tokens@synced | 0 | 2026-12-09 |
+| design-review@synced | 0 | 2026-12-09 |
+| design-flow@synced | 0 | 2026-12-09 |
+| design-everyday-things@synced | 0 | 2026-12-09 |
+| obscura@synced | 0 | 2026-12-09 |
+| brief-to-tasks@synced | 0 | 2026-12-09 |
+| break-ui@synced | 0 | 2026-12-09 |
+| animation-performance@synced | 0 | 2026-12-09 |
+| mobile-native@synced | 0 | 2026-12-09 |
+| emil-design-eng@synced | 0 | 2026-12-09 |
+| instagram-carousel@synced | 0 | 2026-12-09 |
+| traction-eos@synced | 0 | 2026-12-09 |
+| team-topologies@synced | 0 | 2026-12-09 |
+| storybrand-messaging@synced | 0 | 2026-12-09 |
+| scorecard-marketing@synced | 0 | 2026-12-09 |
+| one-page-marketing@synced | 0 | 2026-12-09 |
+| obviously-awesome@synced | 0 | 2026-12-09 |
+| negotiation@synced | 0 | 2026-12-09 |
+| monetizing-innovation@synced | 0 | 2026-12-09 |
+| made-to-stick@synced | 0 | 2026-12-09 |
+| lean-analytics@synced | 0 | 2026-12-09 |
+| influence-psychology@synced | 0 | 2026-12-09 |
+| improve-business@synced | 0 | 2026-12-09 |
+| hundred-million-offers@synced | 0 | 2026-12-09 |
+| high-output-management@synced | 0 | 2026-12-09 |
+| grow-website@synced | 0 | 2026-12-09 |
+| good-strategy-bad-strategy@synced | 0 | 2026-12-09 |
+| drive-motivation@synced | 0 | 2026-12-09 |
+| cro-methodology@synced | 0 | 2026-12-09 |
+| contagious@synced | 0 | 2026-12-09 |
+| blue-ocean-strategy@synced | 0 | 2026-12-09 |
+| model-router@synced | 0 | 2026-12-09 |
+| value-prop-statements@synced | 0 | 2026-12-09 |
+| user-personas@synced | 0 | 2026-12-09 |
+| summarize-interview@synced | 0 | 2026-12-09 |
+| privacy-policy@synced | 0 | 2026-12-09 |
+| pricing-strategy@synced | 0 | 2026-12-09 |
+| positioning-ideas@synced | 0 | 2026-12-09 |
+| interview-script@synced | 0 | 2026-12-09 |
+| ideal-customer-profile@synced | 0 | 2026-12-09 |
+| competitive-battlecard@synced | 0 | 2026-12-09 |
+| entity-optimizer@synced | 0 | 2026-12-09 |
+| seo-content-writer@synced | 0 | 2026-12-09 |
+| meta-tags-optimizer@synced | 0 | 2026-12-09 |
+| content-quality-auditor@synced | 0 | 2026-12-09 |
+| research@synced | 0 | 2026-12-09 |
+| security-review@synced | 0 | 2026-12-09 |
+| writing-skills@synced | 0 | 2026-12-09 |
+| systematic-debugging@synced | 0 | 2026-12-09 |
+| verification-before-completion@synced | 0 | 2026-12-09 |
+| writing-plans@synced | 0 | 2026-12-09 |
+| brainstorming@synced | 0 | 2026-12-09 |
+| spec-build-review@synced | 0 | 2026-12-09 |
+| music-analysis@synced | 0 | 2026-12-09 |
+| mastering-engineer@synced | 0 | 2026-12-09 |
+| audio-engineering-patterns@synced | 0 | 2026-12-09 |
+| caveman@synced | 0 | 2026-12-09 |
+| ad-campaign-management@synced | 0 | 2026-12-09 |
+| llm-council@synced | 0 | 2026-12-09 |
+| context-engineering@synced | 0 | 2026-12-09 |
+| frontend-design-pro@synced | 0 | 2026-12-09 |
+| humanizer-ru@synced | 0 | 2026-12-09 |
+| marketing-skills@synced | 0 | 2026-12-09 |
+| stop-slop@synced | 0 | 2026-12-09 |
+| frontend-design@synced | 0 | 2026-12-09 |
 
 ### skillUsage (top-level и namespaced)
 
@@ -448,7 +534,7 @@ _Автосгенерировано хуком `scripts/sync-environment-manifes
 |---|---|---|---|---|
 | /Users/Rajuna/projects/The-Open-Sky | git@github.com:Rajayakov/The-Open-Sky.git | design-system-sync | 011a37a Sync design-system docs: CLAUDE.md, DESIGN.md, materials | 48 uncommitted |
 | /Users/Rajuna/projects/kambo-landing | https://github.com/Rajayakov/Kambo-Landing.git | main | b0b02e1 Content: replace frog favicon with the requested star icon | clean |
-| /Users/Rajuna/projects/Yakov-Rajuna | git@github.com:Rajayakov/Yakov-Rajuna.git | main | edc6e89 auto: sync environment manifest | 2 uncommitted |
+| /Users/Rajuna/projects/Yakov-Rajuna | git@github.com:Rajayakov/Yakov-Rajuna.git | main | 8a337db auto: sync environment manifest | 2 uncommitted |
 
 ## Локальные скиллы внутри проектов
 

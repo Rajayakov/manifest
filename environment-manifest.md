@@ -2,7 +2,7 @@
 
 _Автосгенерировано хуком `scripts/sync-environment-manifest.sh` (SessionStart). Не редактировать вручную — правки будут перезаписаны следующей сессией._
 
-Дата последнего обновления: 2026-12-07 16:17:46 +0700
+Дата последнего обновления: 2026-12-09 10:32:43 +0700
 
 ## Скиллы — ~/.claude/skills
 
@@ -182,9 +182,9 @@ _Автосгенерировано хуком `scripts/sync-environment-manifes
 
 | Плагин | usageCount | lastUsedAt |
 |---|---|---|
-| aaron-marketing@aaron | 2185 | 2026-12-07 |
-| gearbox@gearbox | 435 | 2026-12-07 |
-| superpowers@skills-dir | 385 | 2026-12-07 |
+| aaron-marketing@aaron | 2192 | 2026-12-08 |
+| gearbox@gearbox | 441 | 2026-12-08 |
+| superpowers@skills-dir | 387 | 2026-12-08 |
 | taste-skill@skills-dir | 19 | 2026-07-15 |
 | ui-ux-pro-max@skills-dir | 6 | 2026-07-15 |
 | claude-code-setup@claude-plugins-official | 1 | 2026-07-22 |
@@ -208,6 +208,7 @@ _Автосгенерировано хуком `scripts/sync-environment-manifes
 | cc-plugin-privacy@builtin | 0 | 2026-11-12 |
 | cc-plugin-easel@builtin | 0 | 2026-11-13 |
 | cc-plugin-verbs@builtin | 0 | 2026-12-06 |
+| cli-anything@cli-anything | 0 | 2026-12-08 |
 
 ### skillUsage (top-level и namespaced)
 
@@ -447,7 +448,7 @@ _Автосгенерировано хуком `scripts/sync-environment-manifes
 |---|---|---|---|---|
 | /Users/Rajuna/projects/The-Open-Sky | git@github.com:Rajayakov/The-Open-Sky.git | design-system-sync | 011a37a Sync design-system docs: CLAUDE.md, DESIGN.md, materials | 48 uncommitted |
 | /Users/Rajuna/projects/kambo-landing | https://github.com/Rajayakov/Kambo-Landing.git | main | b0b02e1 Content: replace frog favicon with the requested star icon | clean |
-| /Users/Rajuna/projects/Yakov-Rajuna | git@github.com:Rajayakov/Yakov-Rajuna.git | main | cc3d3eb auto: sync environment manifest | 2 uncommitted |
+| /Users/Rajuna/projects/Yakov-Rajuna | git@github.com:Rajayakov/Yakov-Rajuna.git | main | 477d631 auto: sync environment manifest | 2 uncommitted |
 
 ## Локальные скиллы внутри проектов
 

@@ -2,7 +2,7 @@
 
 _Автосгенерировано хуком `scripts/sync-environment-manifest.sh` (SessionStart). Не редактировать вручную — правки будут перезаписаны следующей сессией._
 
-Дата последнего обновления: 2026-12-10 14:31:50 +0700
+Дата последнего обновления: 2026-12-11 09:38:53 +0700
 
 ## Скиллы — ~/.claude/skills
 
@@ -182,8 +182,8 @@ _Автосгенерировано хуком `scripts/sync-environment-manifes
 
 | Плагин | usageCount | lastUsedAt |
 |---|---|---|
-| aaron-marketing@aaron | 2246 | 2026-12-10 |
-| gearbox@gearbox | 473 | 2026-12-10 |
+| aaron-marketing@aaron | 2266 | 2026-12-10 |
+| gearbox@gearbox | 484 | 2026-12-10 |
 | superpowers@skills-dir | 399 | 2026-12-10 |
 | taste-skill@skills-dir | 19 | 2026-07-15 |
 | ui-ux-pro-max@skills-dir | 6 | 2026-07-15 |
@@ -534,7 +534,7 @@ _Автосгенерировано хуком `scripts/sync-environment-manifes
 |---|---|---|---|---|
 | /Users/Rajuna/projects/The-Open-Sky | git@github.com:Rajayakov/The-Open-Sky.git | design-system-sync | 011a37a Sync design-system docs: CLAUDE.md, DESIGN.md, materials | 48 uncommitted |
 | /Users/Rajuna/projects/kambo-landing | https://github.com/Rajayakov/Kambo-Landing.git | main | b0b02e1 Content: replace frog favicon with the requested star icon | clean |
-| /Users/Rajuna/projects/Yakov-Rajuna | git@github.com:Rajayakov/Yakov-Rajuna.git | main | fb1f81c auto: sync environment manifest | 2 uncommitted |
+| /Users/Rajuna/projects/Yakov-Rajuna | git@github.com:Rajayakov/Yakov-Rajuna.git | main | d5d3c90 auto: sync environment manifest | 1 uncommitted |
 
 ## Локальные скиллы внутри проектов
 
@@ -555,6 +555,12 @@ _Автосгенерировано хуком `scripts/sync-environment-manifes
 - sacred-lixury-direction.md
 - ui-ux-pro-max
 - using-superpowers
+
+## Аудио-плагины (macOS, Logic Pro 10.7.x)
+
+- Riverflux Audio Relic 0.5.1 — 20 плагинов (RF-*), /Library/Audio/Plug-Ins/Components, формат AU, бесплатный пак «pay what you like», проверен 2026-12-10 (codesign OK, auval PASS 20/20). Старая 0.4.6 (16 плагинов) удалена 2026-12-10 (карантин очищен).
+- Не-AU форматы: по аудиту 2026-12-10 удалены все, кроме Waves (по запрету не трогали): VST — Waves StudioRack for OBS; VST3 — WaveShell1-VST3 17.8; AAX — WaveShell1-AAX 16.7 и 17.8; WPAPI — WaveShell1 16.7 и 17.8. Удалены: CodeRedFree (VST, VST3), DZTL8 Merg (VST3), SpectraLayers (VST3, AAX, Bridge), Atmospheres 2, PitchNet, Raizes Player, ERA6_RoomToneMatch, VoiceChanger (AAX). CLAP нет.
+- Дубли: дублей AU-идентификаторов нет (Relic 0.4.6/0.5.1 устранён). Две версии Waves рядом: WaveShell1-AU 16.7.33 и 17.8.50 (для Monterey у Waves официально V15, статус «не проверено»).
 
 ## Решения
 

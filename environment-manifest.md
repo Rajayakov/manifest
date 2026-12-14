@@ -2,7 +2,7 @@
 
 _Автосгенерировано хуком `scripts/sync-environment-manifest.sh` (SessionStart). Не редактировать вручную — правки будут перезаписаны следующей сессией._
 
-Дата последнего обновления: 2026-12-13 12:55:35 +0700
+Дата последнего обновления: 2026-12-14 16:41:01 +0700
 
 ## Скиллы — ~/.claude/skills
 
@@ -120,7 +120,134 @@ _Автосгенерировано хуком `scripts/sync-environment-manifes
         "version": "16.1.1",
         "installedAt": "2026-07-09T07:53:02.653Z",
         "lastUpdated": "2026-07-09T07:53:02.653Z",
-        "gitCommitSha": "a41e297cdae73c280391b69154e8d1ce9dbaee7f"
+        "gitCommitSha": "a41e297cdae73c280391b69154e8d1ce9dbaee7f",
+        "entryDeclarations": {
+          "commands": "./commands/",
+          "skills": [
+            "./seo-geo/research/keyword-research",
+            "./seo-geo/research/competitor-analysis",
+            "./seo-geo/research/serp-analysis",
+            "./seo-geo/research/content-gap-analysis",
+            "./seo-geo/build/content-writer",
+            "./seo-geo/build/geo-content-optimizer",
+            "./seo-geo/build/serp-markup-builder",
+            "./seo-geo/build/page-play-builder",
+            "./seo-geo/optimize/content-quality-auditor",
+            "./seo-geo/optimize/technical-seo-checker",
+            "./seo-geo/optimize/on-page-seo-auditor",
+            "./seo-geo/optimize/site-structure-optimizer",
+            "./seo-geo/monitor/domain-authority-auditor",
+            "./seo-geo/monitor/rank-tracker",
+            "./seo-geo/monitor/performance-monitor",
+            "./seo-geo/monitor/offsite-signal-analyzer",
+            "./influencer/discover/audience-mapper",
+            "./influencer/discover/trend-spotter",
+            "./influencer/discover/influencer-discovery",
+            "./influencer/discover/fit-scorer",
+            "./influencer/plan/competitor-tracker",
+            "./influencer/plan/campaign-planner",
+            "./influencer/plan/brief-generator",
+            "./influencer/plan/budget-optimizer",
+            "./influencer/activate/outreach-manager",
+            "./influencer/activate/content-reviewer",
+            "./influencer/activate/contract-helper",
+            "./influencer/activate/content-amplifier",
+            "./influencer/measure/landing-optimizer",
+            "./influencer/measure/performance-analyzer",
+            "./influencer/measure/roi-calculator",
+            "./influencer/measure/report-generator",
+            "./ad/research/campaign-architect",
+            "./ad/research/audience-segment-builder",
+            "./ad/research/search-term-miner",
+            "./ad/research/product-feed-optimizer",
+            "./ad/orchestrate/ad-creative-builder",
+            "./ad/orchestrate/ad-test-designer",
+            "./ad/orchestrate/bid-strategy-planner",
+            "./ad/orchestrate/landing-experience-checker",
+            "./ad/activate/ad-account-auditor",
+            "./ad/activate/conversion-signal-qa",
+            "./ad/activate/placement-exclusion-manager",
+            "./ad/activate/conversion-value-mapper",
+            "./ad/scale/paid-measurement-loop",
+            "./ad/scale/attribution-reconciler",
+            "./ad/scale/budget-pacing-monitor",
+            "./ad/scale/fatigue-frequency-manager",
+            "./email/setup/deliverability-qa",
+            "./email/setup/list-segment-builder",
+            "./email/setup/list-growth-designer",
+            "./email/setup/list-hygiene-monitor",
+            "./email/engage/email-creative-builder",
+            "./email/engage/subject-line-lab",
+            "./email/engage/email-render-builder",
+            "./email/engage/dynamic-content-personalizer",
+            "./email/nurture/email-sequence-designer",
+            "./email/nurture/newsletter-monetization-planner",
+            "./email/nurture/preference-frequency-manager",
+            "./email/nurture/reactivation-specialist",
+            "./email/deliver/email-quality-auditor",
+            "./email/deliver/send-experiment-designer",
+            "./email/deliver/inbox-placement-monitor",
+            "./email/deliver/cold-outbound-sequencer",
+            "./launch/research/positioning-mapper",
+            "./launch/research/launch-tier-planner",
+            "./launch/research/launch-window-planner",
+            "./launch/research/early-access-designer",
+            "./launch/assemble/message-house-builder",
+            "./launch/assemble/launch-asset-packager",
+            "./launch/assemble/pricing-packaging-planner",
+            "./launch/assemble/sales-enablement-kit",
+            "./launch/mobilize/launch-readiness-auditor",
+            "./launch/mobilize/launch-day-conductor",
+            "./launch/mobilize/community-launch-runner",
+            "./launch/mobilize/press-media-relations",
+            "./launch/prove/launch-monitor",
+            "./launch/prove/launch-feedback-synthesizer",
+            "./launch/prove/launch-retro-analyzer",
+            "./launch/prove/momentum-planner",
+            "./social/explore/channel-portfolio-planner",
+            "./social/explore/voice-dossier-builder",
+            "./social/explore/platform-norm-profiler",
+            "./social/explore/participation-warmup-planner",
+            "./social/craft/social-calendar-builder",
+            "./social/craft/social-creative-builder",
+            "./social/craft/short-video-scripter",
+            "./social/craft/advocacy-program-designer",
+            "./social/host/social-quality-auditor",
+            "./social/host/engagement-inbox-manager",
+            "./social/host/social-selling-planner",
+            "./social/host/crisis-response-planner",
+            "./social/observe/social-pulse-monitor",
+            "./social/observe/share-of-voice-tracker",
+            "./social/observe/dark-social-attributor",
+            "./social/observe/social-measurement-loop",
+            "./narrative/trace/narrative-baseline-mapper",
+            "./narrative/trace/category-narrative-mapper",
+            "./narrative/trace/audience-belief-mapper",
+            "./narrative/trace/positioning-truth-tracer",
+            "./narrative/architect/strategic-narrative-designer",
+            "./narrative/architect/message-system-architect",
+            "./narrative/architect/brand-language-codifier",
+            "./narrative/architect/story-bank-builder",
+            "./narrative/land/narrative-cascade-planner",
+            "./narrative/land/pitch-narrative-builder",
+            "./narrative/land/narrative-enablement-kit",
+            "./narrative/land/proof-point-packager",
+            "./narrative/evaluate/narrative-quality-auditor",
+            "./narrative/evaluate/message-test-designer",
+            "./narrative/evaluate/narrative-resonance-monitor",
+            "./narrative/evaluate/narrative-drift-monitor",
+            "./protocol/entity-optimizer",
+            "./protocol/creator-registry",
+            "./protocol/offer-claims-registry",
+            "./protocol/consent-registry",
+            "./protocol/launch-registry",
+            "./protocol/channel-registry",
+            "./protocol/narrative-registry",
+            "./protocol/memory-management"
+          ],
+          "strict": true,
+          "relativeSource": "./"
+        }
       }
     ],
     "gearbox@gearbox": [
@@ -130,7 +257,11 @@ _Автосгенерировано хуком `scripts/sync-environment-manifes
         "version": "0.2.0",
         "installedAt": "2026-07-11T18:50:05.164Z",
         "lastUpdated": "2026-07-11T18:50:05.164Z",
-        "gitCommitSha": "f80c0d3f4fcc1015d3ca190b9cc425fb41cc65db"
+        "gitCommitSha": "f80c0d3f4fcc1015d3ca190b9cc425fb41cc65db",
+        "entryDeclarations": {
+          "strict": true,
+          "relativeSource": "./"
+        }
       }
     ],
     "web-quality-skills@addy-web-quality-skills": [
@@ -140,7 +271,11 @@ _Автосгенерировано хуком `scripts/sync-environment-manifes
         "version": "1.0.0",
         "installedAt": "2026-07-14T11:18:44.231Z",
         "lastUpdated": "2026-07-14T11:18:44.231Z",
-        "gitCommitSha": "95d6e255afe1596b557d7a8498517884438f5b3a"
+        "gitCommitSha": "95d6e255afe1596b557d7a8498517884438f5b3a",
+        "entryDeclarations": {
+          "strict": true,
+          "relativeSource": "./"
+        }
       }
     ],
     "claude-code-setup@claude-plugins-official": [
@@ -183,9 +318,9 @@ _Автосгенерировано хуком `scripts/sync-environment-manifes
 
 | Плагин | usageCount | lastUsedAt |
 |---|---|---|
-| aaron-marketing@aaron | 2371 | 2026-12-13 |
-| gearbox@gearbox | 534 | 2026-12-13 |
-| superpowers@skills-dir | 405 | 2026-12-13 |
+| aaron-marketing@aaron | 2412 | 2026-12-14 |
+| gearbox@gearbox | 552 | 2026-12-14 |
+| superpowers@skills-dir | 407 | 2026-12-14 |
 | taste-skill@skills-dir | 19 | 2026-07-15 |
 | ui-ux-pro-max@skills-dir | 6 | 2026-07-15 |
 | claude-code-setup@claude-plugins-official | 1 | 2026-07-22 |
@@ -296,6 +431,7 @@ _Автосгенерировано хуком `scripts/sync-environment-manifes
 | marketing-skills@synced | 0 | 2026-12-09 |
 | stop-slop@synced | 0 | 2026-12-09 |
 | frontend-design@synced | 0 | 2026-12-09 |
+| recorder-drift-sync@synced | 0 | 2026-12-14 |
 
 ### skillUsage (top-level и namespaced)
 
@@ -535,7 +671,7 @@ _Автосгенерировано хуком `scripts/sync-environment-manifes
 |---|---|---|---|---|
 | /Users/Rajuna/projects/The-Open-Sky | git@github.com:Rajayakov/The-Open-Sky.git | design-system-sync | 011a37a Sync design-system docs: CLAUDE.md, DESIGN.md, materials | 48 uncommitted |
 | /Users/Rajuna/projects/kambo-landing | https://github.com/Rajayakov/Kambo-Landing.git | main | b0b02e1 Content: replace frog favicon with the requested star icon | clean |
-| /Users/Rajuna/projects/Yakov-Rajuna | git@github.com:Rajayakov/Yakov-Rajuna.git | main | 9341ffc auto: sync environment manifest | 1 uncommitted |
+| /Users/Rajuna/projects/Yakov-Rajuna | git@github.com:Rajayakov/Yakov-Rajuna.git | main | d8b4111 auto: sync environment manifest | 1 uncommitted |
 
 ## Локальные скиллы внутри проектов
 

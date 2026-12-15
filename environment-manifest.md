@@ -2,7 +2,7 @@
 
 _Автосгенерировано хуком `scripts/sync-environment-manifest.sh` (SessionStart). Не редактировать вручную — правки будут перезаписаны следующей сессией._
 
-Дата последнего обновления: 2026-12-15 14:55:06 +0700
+Дата последнего обновления: 2026-12-15 15:46:54 +0700
 
 ## Скиллы — ~/.claude/skills
 
@@ -323,9 +323,9 @@ _Автосгенерировано хуком `scripts/sync-environment-manifes
 
 | Плагин | usageCount | lastUsedAt |
 |---|---|---|
-| aaron-marketing@aaron | 2628 | 2026-12-15 |
-| gearbox@gearbox | 638 | 2026-12-15 |
-| superpowers@skills-dir | 436 | 2026-12-15 |
+| aaron-marketing@aaron | 2638 | 2026-12-15 |
+| gearbox@gearbox | 643 | 2026-12-15 |
+| superpowers@skills-dir | 437 | 2026-12-15 |
 | taste-skill@skills-dir | 19 | 2026-07-15 |
 | ui-ux-pro-max@skills-dir | 6 | 2026-07-15 |
 | claude-code-setup@claude-plugins-official | 1 | 2026-07-22 |
@@ -464,11 +464,11 @@ _Автосгенерировано хуком `scripts/sync-environment-manifes
 | artifact-design | 3 | 2026-07-27 |
 | projects/The-Open-Sky:impeccable | 3 | 2026-07-20 |
 | file-organizer | 3 | 2026-12-14 |
+| audio-cleanup | 3 | 2026-12-15 |
 | verify | 2 | 2026-06-24 |
 | ui-ux-pro-max | 2 | 2026-07-14 |
 | grill-me | 2 | 2026-07-07 |
 | skill-creator | 2 | 2026-12-14 |
-| audio-cleanup | 2 | 2026-12-15 |
 | composio-cli | 1 | 2026-06-20 |
 | connect | 1 | 2026-06-21 |
 | caveman-help | 1 | 2026-06-23 |
@@ -681,7 +681,7 @@ _Автосгенерировано хуком `scripts/sync-environment-manifes
 |---|---|---|---|---|
 | /Users/Rajuna/projects/The-Open-Sky | git@github.com:Rajayakov/The-Open-Sky.git | design-system-sync | 011a37a Sync design-system docs: CLAUDE.md, DESIGN.md, materials | 48 uncommitted |
 | /Users/Rajuna/projects/kambo-landing | https://github.com/Rajayakov/Kambo-Landing.git | main | b0b02e1 Content: replace frog favicon with the requested star icon | clean |
-| /Users/Rajuna/projects/Yakov-Rajuna | git@github.com:Rajayakov/Yakov-Rajuna.git | main | 5e59a9d auto: sync environment manifest | 1 uncommitted |
+| /Users/Rajuna/projects/Yakov-Rajuna | git@github.com:Rajayakov/Yakov-Rajuna.git | main | ac1a567 auto: sync environment manifest | 1 uncommitted |
 
 ## Локальные скиллы внутри проектов
 

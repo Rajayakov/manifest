@@ -2,7 +2,7 @@
 
 _Автосгенерировано хуком `scripts/sync-environment-manifest.sh` (SessionStart). Не редактировать вручную — правки будут перезаписаны следующей сессией._
 
-Дата последнего обновления: 2026-12-14 23:06:32 +0700
+Дата последнего обновления: 2026-12-15 13:12:45 +0700
 
 ## Скиллы — ~/.claude/skills
 
@@ -107,11 +107,15 @@ _Автосгенерировано хуком `scripts/sync-environment-manifes
     "github@claude-plugins-official": [
       {
         "scope": "user",
-        "installPath": "/Users/Rajuna/.claude/plugins/cache/claude-plugins-official/github/c976f697a0dd",
-        "version": "c976f697a0dd",
+        "installPath": "/Users/Rajuna/.claude/plugins/cache/claude-plugins-official/github/13c93bde72a6",
+        "version": "13c93bde72a6",
         "installedAt": "2026-05-13T08:13:53.134Z",
-        "lastUpdated": "2026-12-12T13:58:42.754Z",
-        "gitCommitSha": "c976f697a0dd0000000049a8b8b52626bfff20d2"
+        "lastUpdated": "2026-12-15T05:02:39.397Z",
+        "gitCommitSha": "13c93bde72a6000000000ed99c47d5c4a1b42566",
+        "entryDeclarations": {
+          "strict": true,
+          "relativeSource": "./external_plugins/github"
+        }
       }
     ],
     "aaron-marketing@aaron": [
@@ -319,9 +323,9 @@ _Автосгенерировано хуком `scripts/sync-environment-manifes
 
 | Плагин | usageCount | lastUsedAt |
 |---|---|---|
-| aaron-marketing@aaron | 2546 | 2026-12-14 |
-| gearbox@gearbox | 596 | 2026-12-14 |
-| superpowers@skills-dir | 419 | 2026-12-14 |
+| aaron-marketing@aaron | 2589 | 2026-12-15 |
+| gearbox@gearbox | 623 | 2026-12-15 |
+| superpowers@skills-dir | 434 | 2026-12-15 |
 | taste-skill@skills-dir | 19 | 2026-07-15 |
 | ui-ux-pro-max@skills-dir | 6 | 2026-07-15 |
 | claude-code-setup@claude-plugins-official | 1 | 2026-07-22 |
@@ -433,6 +437,7 @@ _Автосгенерировано хуком `scripts/sync-environment-manifes
 | stop-slop@synced | 0 | 2026-12-09 |
 | frontend-design@synced | 0 | 2026-12-09 |
 | recorder-drift-sync@synced | 0 | 2026-12-14 |
+| audio-cleanup@synced | 0 | 2026-12-15 |
 
 ### skillUsage (top-level и namespaced)
 
@@ -449,6 +454,7 @@ _Автосгенерировано хуком `scripts/sync-environment-manifes
 | design-taste-frontend | 4 | 2026-07-14 |
 | taste-skill:redesign-skill | 4 | 2026-07-15 |
 | design-review | 4 | 2026-07-14 |
+| superpowers:systematic-debugging | 4 | 2026-12-15 |
 | ponytail | 4 | 2026-07-11 |
 | run | 3 | 2026-07-01 |
 | update-config | 3 | 2026-07-09 |
@@ -456,13 +462,13 @@ _Автосгенерировано хуком `scripts/sync-environment-manifes
 | taste-skill:taste-skill | 3 | 2026-06-29 |
 | taste-skill:taste-skill-v1 | 3 | 2026-07-01 |
 | artifact-design | 3 | 2026-07-27 |
-| superpowers:systematic-debugging | 3 | 2026-11-30 |
 | projects/The-Open-Sky:impeccable | 3 | 2026-07-20 |
 | file-organizer | 3 | 2026-12-14 |
 | verify | 2 | 2026-06-24 |
 | ui-ux-pro-max | 2 | 2026-07-14 |
 | grill-me | 2 | 2026-07-07 |
 | skill-creator | 2 | 2026-12-14 |
+| audio-cleanup | 2 | 2026-12-15 |
 | composio-cli | 1 | 2026-06-20 |
 | connect | 1 | 2026-06-21 |
 | caveman-help | 1 | 2026-06-23 |
@@ -483,7 +489,6 @@ _Автосгенерировано хуком `scripts/sync-environment-manifes
 | anthropic-skills:plugin-clone-measure | 1 | 2026-11-29 |
 | recorder-drift-sync | 1 | 2026-12-14 |
 | superpowers:verification-before-completion | 1 | 2026-12-14 |
-| audio-cleanup | 1 | 2026-12-14 |
 
 ## MCP-серверы
 
@@ -676,7 +681,7 @@ _Автосгенерировано хуком `scripts/sync-environment-manifes
 |---|---|---|---|---|
 | /Users/Rajuna/projects/The-Open-Sky | git@github.com:Rajayakov/The-Open-Sky.git | design-system-sync | 011a37a Sync design-system docs: CLAUDE.md, DESIGN.md, materials | 48 uncommitted |
 | /Users/Rajuna/projects/kambo-landing | https://github.com/Rajayakov/Kambo-Landing.git | main | b0b02e1 Content: replace frog favicon with the requested star icon | clean |
-| /Users/Rajuna/projects/Yakov-Rajuna | git@github.com:Rajayakov/Yakov-Rajuna.git | main | 2d6150d auto: sync environment manifest | 1 uncommitted |
+| /Users/Rajuna/projects/Yakov-Rajuna | git@github.com:Rajayakov/Yakov-Rajuna.git | main | 3ce380d auto: sync environment manifest | 1 uncommitted |
 
 ## Локальные скиллы внутри проектов
 

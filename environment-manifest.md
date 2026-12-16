@@ -2,7 +2,7 @@
 
 _Автосгенерировано хуком `scripts/sync-environment-manifest.sh` (SessionStart). Не редактировать вручную — правки будут перезаписаны следующей сессией._
 
-Дата последнего обновления: 2026-12-16 16:07:44 +0700
+Дата последнего обновления: 2026-12-16 21:49:28 +0700
 
 ## Скиллы — ~/.claude/skills
 
@@ -323,9 +323,9 @@ _Автосгенерировано хуком `scripts/sync-environment-manifes
 
 | Плагин | usageCount | lastUsedAt |
 |---|---|---|
-| aaron-marketing@aaron | 2855 | 2026-12-16 |
-| gearbox@gearbox | 752 | 2026-12-16 |
-| superpowers@skills-dir | 453 | 2026-12-16 |
+| aaron-marketing@aaron | 2917 | 2026-12-16 |
+| gearbox@gearbox | 766 | 2026-12-16 |
+| superpowers@skills-dir | 458 | 2026-12-16 |
 | taste-skill@skills-dir | 19 | 2026-07-15 |
 | ui-ux-pro-max@skills-dir | 6 | 2026-07-15 |
 | claude-code-setup@claude-plugins-official | 1 | 2026-07-22 |
@@ -447,6 +447,7 @@ _Автосгенерировано хуком `scripts/sync-environment-manifes
 | screenshot-desktop | 9 | 2026-07-20 |
 | find-skills | 6 | 2026-07-01 |
 | frontend-design | 6 | 2026-07-14 |
+| audio-cleanup | 6 | 2026-12-16 |
 | webapp-testing | 5 | 2026-07-04 |
 | taste-skill:soft-skill | 5 | 2026-07-15 |
 | ui-ux-pro-max:ui-ux-pro-max | 5 | 2026-07-15 |
@@ -456,7 +457,6 @@ _Автосгенерировано хуком `scripts/sync-environment-manifes
 | design-review | 4 | 2026-07-14 |
 | superpowers:systematic-debugging | 4 | 2026-12-15 |
 | ponytail | 4 | 2026-07-11 |
-| audio-cleanup | 4 | 2026-12-16 |
 | run | 3 | 2026-07-01 |
 | update-config | 3 | 2026-07-09 |
 | caveman-compress | 3 | 2026-07-11 |
@@ -468,6 +468,7 @@ _Автосгенерировано хуком `scripts/sync-environment-manifes
 | verify | 2 | 2026-06-24 |
 | ui-ux-pro-max | 2 | 2026-07-14 |
 | grill-me | 2 | 2026-07-07 |
+| recorder-drift-sync | 2 | 2026-12-16 |
 | skill-creator | 2 | 2026-12-14 |
 | composio-cli | 1 | 2026-06-20 |
 | connect | 1 | 2026-06-21 |
@@ -487,7 +488,6 @@ _Автосгенерировано хуком `scripts/sync-environment-manifes
 | superpowers:brainstorming | 1 | 2026-07-28 |
 | hallmark | 1 | 2026-10-30 |
 | anthropic-skills:plugin-clone-measure | 1 | 2026-11-29 |
-| recorder-drift-sync | 1 | 2026-12-14 |
 | superpowers:verification-before-completion | 1 | 2026-12-14 |
 
 ## MCP-серверы
@@ -681,7 +681,7 @@ _Автосгенерировано хуком `scripts/sync-environment-manifes
 |---|---|---|---|---|
 | /Users/Rajuna/projects/The-Open-Sky | git@github.com:Rajayakov/The-Open-Sky.git | design-system-sync | 011a37a Sync design-system docs: CLAUDE.md, DESIGN.md, materials | 48 uncommitted |
 | /Users/Rajuna/projects/kambo-landing | https://github.com/Rajayakov/Kambo-Landing.git | main | b0b02e1 Content: replace frog favicon with the requested star icon | clean |
-| /Users/Rajuna/projects/Yakov-Rajuna | git@github.com:Rajayakov/Yakov-Rajuna.git | main | 345d896 auto: sync environment manifest | 1 uncommitted |
+| /Users/Rajuna/projects/Yakov-Rajuna | git@github.com:Rajayakov/Yakov-Rajuna.git | main | 95fbc1f auto: sync environment manifest | 1 uncommitted |
 
 ## Локальные скиллы внутри проектов
 

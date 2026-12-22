@@ -2,7 +2,7 @@
 
 _Автосгенерировано хуком `scripts/sync-environment-manifest.sh` (SessionStart). Не редактировать вручную — правки будут перезаписаны следующей сессией._
 
-Дата последнего обновления: 2026-12-16 21:49:28 +0700
+Дата последнего обновления: 2026-12-22 22:16:20 +0700
 
 ## Скиллы — ~/.claude/skills
 
@@ -107,11 +107,11 @@ _Автосгенерировано хуком `scripts/sync-environment-manifes
     "github@claude-plugins-official": [
       {
         "scope": "user",
-        "installPath": "/Users/Rajuna/.claude/plugins/cache/claude-plugins-official/github/2495147df4e7",
-        "version": "2495147df4e7",
+        "installPath": "/Users/Rajuna/.claude/plugins/cache/claude-plugins-official/github/c9308d8f85c0",
+        "version": "c9308d8f85c0",
         "installedAt": "2026-05-13T08:13:53.134Z",
-        "lastUpdated": "2026-12-16T01:52:57.605Z",
-        "gitCommitSha": "2495147df4e7000000004bf3b72715ec153240aa",
+        "lastUpdated": "2026-12-22T13:59:42.402Z",
+        "gitCommitSha": "c9308d8f85c0000000008189c9eb2eef7de4fa86",
         "entryDeclarations": {
           "strict": true,
           "relativeSource": "./external_plugins/github"
@@ -323,9 +323,9 @@ _Автосгенерировано хуком `scripts/sync-environment-manifes
 
 | Плагин | usageCount | lastUsedAt |
 |---|---|---|
-| aaron-marketing@aaron | 2917 | 2026-12-16 |
-| gearbox@gearbox | 766 | 2026-12-16 |
-| superpowers@skills-dir | 458 | 2026-12-16 |
+| aaron-marketing@aaron | 2990 | 2026-12-22 |
+| gearbox@gearbox | 785 | 2026-12-22 |
+| superpowers@skills-dir | 463 | 2026-12-22 |
 | taste-skill@skills-dir | 19 | 2026-07-15 |
 | ui-ux-pro-max@skills-dir | 6 | 2026-07-15 |
 | claude-code-setup@claude-plugins-official | 1 | 2026-07-22 |
@@ -681,7 +681,7 @@ _Автосгенерировано хуком `scripts/sync-environment-manifes
 |---|---|---|---|---|
 | /Users/Rajuna/projects/The-Open-Sky | git@github.com:Rajayakov/The-Open-Sky.git | design-system-sync | 011a37a Sync design-system docs: CLAUDE.md, DESIGN.md, materials | 48 uncommitted |
 | /Users/Rajuna/projects/kambo-landing | https://github.com/Rajayakov/Kambo-Landing.git | main | b0b02e1 Content: replace frog favicon with the requested star icon | clean |
-| /Users/Rajuna/projects/Yakov-Rajuna | git@github.com:Rajayakov/Yakov-Rajuna.git | main | 95fbc1f auto: sync environment manifest | 1 uncommitted |
+| /Users/Rajuna/projects/Yakov-Rajuna | git@github.com:Rajayakov/Yakov-Rajuna.git | main | a6b7ba1 auto: sync environment manifest | 1 uncommitted |
 
 ## Локальные скиллы внутри проектов
 

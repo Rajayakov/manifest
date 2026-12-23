@@ -2,7 +2,7 @@
 
 Публичная копия снимка окружения Claude Code: только имена и версии, без путей, адресов и личных данных. Полный приватный манифест ведётся отдельно.
 
-Дата обновления: 2026-12-23 16:59
+Дата обновления: 2026-12-23 22:13
 
 ## Скиллы Claude
 
@@ -132,7 +132,6 @@ _Скрыто серверов с личными данными: 1_
 
 | Расширение | Версия |
 |---|---|
-| Anthropic.claude-code | 2.1.348 |
 | Anthropic.claude-code | 2.1.357 |
 | astro-build.astro-vscode | 2.17.7 |
 | dbaeumer.vscode-eslint | 3.0.34 |
@@ -146,9 +145,7 @@ _Скрыто серверов с личными данными: 1_
 | ms-python.python | 2026.14.0 |
 | ms-python.vscode-pylance | 2026.4.1 |
 | ms-python.vscode-python-envs | 1.46.0 |
-| openai.chatgpt | 26.1215.61830 |
 | openai.chatgpt | 26.1218.51550 |
-| openai.codex-audio | 26.1218.42203 |
 | openai.codex-audio | 26.1218.51550 |
 | sukumo28.wav-preview | 2.6.0 |
 | swiftlang.swift-vscode | 2.18.1 |

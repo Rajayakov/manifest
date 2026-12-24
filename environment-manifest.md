@@ -2,7 +2,7 @@
 
 Публичная копия снимка окружения Claude Code: только имена и версии, без путей, адресов и личных данных. Полный приватный манифест ведётся отдельно.
 
-Дата обновления: 2026-12-24 07:55
+Дата обновления: 2026-12-24 12:55
 
 ## Скиллы Claude
 
@@ -140,6 +140,7 @@ _Скрыто серверов с личными данными: 1_
 | esbenp.prettier-vscode | 12.4.0 |
 | github.vscode-github-actions | 0.32.3 |
 | llvm-vs-code-extensions.lldb-dap | 0.4.1 |
+| local.codex-newtab-button | 1.0.0 |
 | ms-playwright.playwright | 1.1.19 |
 | ms-python.debugpy | 2026.6.0 |
 | ms-python.python | 2026.14.0 |

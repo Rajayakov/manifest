@@ -2,7 +2,7 @@
 
 Публичная копия снимка окружения Claude Code: только имена и версии, без путей, адресов и личных данных. Полный приватный манифест ведётся отдельно.
 
-Дата обновления: 2026-12-26 12:29
+Дата обновления: 2026-12-26 15:01
 
 ## Скиллы Claude
 
@@ -154,7 +154,7 @@ _Скрыто серверов с личными данными: 1_
 
 ## Аудиоплагины — AU / VST / VST3 / AAX / CLAP (системные и пользовательские)
 
-Всего: 262
+Всего: 266
 
 | Плагин | Формат | Версия |
 |---|---|---|
@@ -310,6 +310,7 @@ _Скрыто серверов с личными данными: 1_
 | ValhallaSupermassive | AU | 6.0.1 |
 | ValhallaUberModAU64 | AU | 1.2.8 |
 | ValhallaVintageVerbAU64 | AU | 4.0.0 |
+| Vital | AU | 1.6.4 |
 | VocalForge | AU | 0.1.7 |
 | Vovious | AU | 1.0.16 |
 | WaveShell1-AU 16.7 | AU | 16.7.33 |
@@ -395,6 +396,7 @@ _Скрыто серверов с личными данными: 1_
 | Filtron | VST | 1.1.1 |
 | MoonEcho | VST | 1.0.0 |
 | SoundID Reference VST Plugin | VST | 5.6.1 |
+| Vital | VST | 1.6.4 |
 | Waves StudioRack for OBS | VST | 16.7.33 |
 | Denoiser | VST3 | 1.0.0 |
 | Enord Instrument | VST3 | 2.1.0 |
@@ -403,9 +405,11 @@ _Скрыто серверов с личными данными: 1_
 | Rare | VST3 | 1.0.0 |
 | SoundID Reference VST3 Plugin | VST3 | 5.6.1 |
 | SpectraLayers | VST3 | 12.0.10.423 |
+| Vital | VST3 | 1.6.4 |
 | WaveShell1-VST3 17.8 | VST3 | 17.8.50 |
 | MAGNETIC MATTER | CLAP | 0.4.0 |
 | TONE3000 | CLAP | 0.0.14 |
+| Vital | CLAP | 1.6.4 |
 | BENDO | AU | 2.0.1 |
 | DRUGS | AU | 1.0.4 |
 | Maciel Audio - VxBx | AU | 1.0.11 |

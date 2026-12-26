@@ -2,7 +2,7 @@
 
 Публичная копия снимка окружения Claude Code: только имена и версии, без путей, адресов и личных данных. Полный приватный манифест ведётся отдельно.
 
-Дата обновления: 2026-12-26 12:00
+Дата обновления: 2026-12-26 12:29
 
 ## Скиллы Claude
 
@@ -307,7 +307,7 @@ _Скрыто серверов с личными данными: 1_
 | ValhallaRoomAU64 | AU | 2.0.0 |
 | ValhallaShimmerAU64 | AU | 1.3.0 |
 | ValhallaSpaceModulator | AU | 1.2.8 |
-| ValhallaSupermassive | AU | 3.0.0 |
+| ValhallaSupermassive | AU | 6.0.1 |
 | ValhallaUberModAU64 | AU | 1.2.8 |
 | ValhallaVintageVerbAU64 | AU | 4.0.0 |
 | VocalForge | AU | 0.1.7 |

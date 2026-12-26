@@ -2,7 +2,7 @@
 
 Публичная копия снимка окружения Claude Code: только имена и версии, без путей, адресов и личных данных. Полный приватный манифест ведётся отдельно.
 
-Дата обновления: 2026-12-26 11:14
+Дата обновления: 2026-12-26 11:42
 
 ## Скиллы Claude
 
@@ -154,7 +154,7 @@ _Скрыто серверов с личными данными: 1_
 
 ## Аудиоплагины — AU / VST / VST3 / AAX / CLAP (системные и пользовательские)
 
-Всего: 257
+Всего: 262
 
 | Плагин | Формат | Версия |
 |---|---|---|
@@ -189,6 +189,8 @@ _Скрыто серверов с личными данными: 1_
 | ERA6_VoiceLeveler | AU | 6.0.20 |
 | Echolite | AU | 1.0.1 |
 | El Capistan | AU | 1.0.2 |
+| Enord Instrument | AU | 2.1.0 |
+| Enord | AU | 2.1.0 |
 | FabFilter Micro | AU | 1.30 |
 | FabFilter One | AU | 3.50 |
 | FabFilter Pro-C 2 | AU | 2.20 |
@@ -395,6 +397,8 @@ _Скрыто серверов с личными данными: 1_
 | SoundID Reference VST Plugin | VST | 5.6.1 |
 | Waves StudioRack for OBS | VST | 16.7.33 |
 | Denoiser | VST3 | 1.0.0 |
+| Enord Instrument | VST3 | 2.1.0 |
+| Enord | VST3 | 2.1.0 |
 | MAGNETIC MATTER | VST3 | 0.4.0 |
 | Rare | VST3 | 1.0.0 |
 | SoundID Reference VST3 Plugin | VST3 | 5.6.1 |
@@ -405,6 +409,7 @@ _Скрыто серверов с личными данными: 1_
 | BENDO | AU | 2.0.1 |
 | DRUGS | AU | 1.0.4 |
 | Maciel Audio - VxBx | AU | 1.0.11 |
+| Nolvra GLOAM | AU | 1.0.8 |
 | O-Freeze | AU | 2.5.0 |
 | Quackapella Link | AU | 1 |
 | Quackapella | AU | 1 |

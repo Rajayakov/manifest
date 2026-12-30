@@ -2,7 +2,7 @@
 
 Публичная копия снимка окружения Claude Code: только имена и версии, без путей, адресов и личных данных. Полный приватный манифест ведётся отдельно.
 
-Дата обновления: 2026-12-27 16:11
+Дата обновления: 2026-12-30 15:07
 
 ## Скиллы Claude
 
@@ -146,15 +146,15 @@ _Скрыто серверов с личными данными: 1_
 | ms-python.python | 2026.14.0 |
 | ms-python.vscode-pylance | 2026.4.1 |
 | ms-python.vscode-python-envs | 1.46.0 |
-| openai.chatgpt | 26.1218.51550 |
-| openai.codex-audio | 26.1218.51550 |
+| openai.chatgpt | 26.1218.102019 |
+| openai.codex-audio | 26.1218.102019 |
 | sukumo28.wav-preview | 2.6.0 |
 | swiftlang.swift-vscode | 2.18.1 |
 | usernamehw.errorlens | 3.30.0 |
 
 ## Аудиоплагины — AU / VST / VST3 / AAX / CLAP (системные и пользовательские)
 
-Всего: 266
+Всего: 267
 
 | Плагин | Формат | Версия |
 |---|---|---|
@@ -284,6 +284,7 @@ _Скрыто серверов с личными данными: 1_
 | Raum | AU | 1.0.0 (R29) |
 | Replika XT | AU | 1.2.2 (R94) |
 | Replika | AU | 1.5.3 (R94) |
+| RevoltPatchableSynth | AU | 1.2.1 |
 | SSL GateVerb | AU | 1.2.1 |
 | SUPERNOVA | AU | 0.4.1 |
 | SXP-Choir | AU | 2.0.0 |
